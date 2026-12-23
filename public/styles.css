@@ -237,6 +237,7 @@ form { display: grid; gap: var(--space-xs); }
   .method li { align-items: baseline; padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-night-rule); }
   .who { padding-block: var(--space-4xl); }
   .contact .wrap { padding-block: var(--space-4xl); }
+  .consent { width: 18rem; } /* estreito para não cobrir o botão da abertura em notebooks */
   .legal { align-items: baseline; }
   .foot { align-items: end; }
   .foot__info { margin-bottom: -0.4em; } /* links na linha de base do logo */
