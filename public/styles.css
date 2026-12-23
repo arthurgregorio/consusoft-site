@@ -178,9 +178,10 @@ form { display: grid; gap: var(--space-xs); }
 .foot { display: grid; gap: var(--space-md); padding-block: var(--space-2xl); }
 .foot .wordmark { justify-self: start; }
 .foot .wordmark svg { width: min(100%, var(--logo-foot-width)); height: auto; }
-.foot__line { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); align-items: center; font-size: var(--text-sm); }
+.foot__info { font-size: var(--text-sm); }
+.foot__links { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); }
 
-.foot__line a { padding-block: var(--space-sm); }
+.foot__links a { padding-block: var(--space-sm); }
 
 [hidden] { display: none !important; }
 .trap { display: none; }
@@ -238,6 +239,7 @@ form { display: grid; gap: var(--space-xs); }
   .contact .wrap { padding-block: var(--space-4xl); }
   .legal { align-items: baseline; }
   .foot { align-items: end; }
+  .foot__info { margin-bottom: -0.4em; } /* links na linha de base do logo */
 }
 @media (min-width: 80rem) {
   :root { --col-gap: var(--space-2xl); }
